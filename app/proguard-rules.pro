@@ -1,0 +1,4 @@
+-keep class com.devpratyush.liquidlauncher.media.MediaNotificationListener { *; }
+-keep class com.devpratyush.liquidlauncher.data.** { *; }
+-keep class com.devpratyush.liquidlauncher.glass.** { *; }
+-keep class com.devpratyush.liquidlauncher.utils.** { *; }
